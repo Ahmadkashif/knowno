@@ -1,0 +1,213 @@
+{
+ "part": "test",
+ "inside": 4500,
+ "outside": 1000,
+ "small bots": {
+  "word similarity": {
+   "auroc": 0.9028,
+   "topic right": 0.9344,
+   "inside kept": 0.9489,
+   "outside caught": 0.5114,
+   "right answers": 0.9024,
+   "caught: outside questions": 0.6138,
+   "caught: other topics": 0.4862
+  },
+  "sorter alone": {
+   "auroc": 0.9667,
+   "topic right": 0.9811,
+   "inside kept": 0.9489,
+   "outside caught": 0.8374,
+   "right answers": 0.9436,
+   "caught: outside questions": 0.9005,
+   "caught: other topics": 0.8219
+  },
+  "sorter's lead": {
+   "auroc": 0.9571,
+   "topic right": 0.9811,
+   "inside kept": 0.9489,
+   "outside caught": 0.7722,
+   "right answers": 0.944,
+   "caught: outside questions": 0.843,
+   "caught: other topics": 0.7547
+  },
+  "knowno": {
+   "auroc": 0.9707,
+   "topic right": 0.9811,
+   "inside kept": 0.9489,
+   "outside caught": 0.8644,
+   "right answers": 0.9431,
+   "caught: outside questions": 0.9429,
+   "caught: other topics": 0.845
+  },
+  "knowno, own cut": {
+   "0.99": {
+    "inside kept": 0.9829,
+    "outside caught": 0.671,
+    "right answers": 0.972,
+    "expected caught": 0.6831,
+    "caught: outside questions": 0.8144,
+    "caught: other topics": 0.6356
+   },
+   "0.95": {
+    "inside kept": 0.9251,
+    "outside caught": 0.9164,
+    "right answers": 0.9216,
+    "expected caught": 0.9411,
+    "caught: outside questions": 0.9699,
+    "caught: other topics": 0.9032
+   },
+   "0.9": {
+    "inside kept": 0.8691,
+    "outside caught": 0.9575,
+    "right answers": 0.8687,
+    "expected caught": 0.977,
+    "caught: outside questions": 0.9879,
+    "caught: other topics": 0.95
+   },
+   "0.8": {
+    "inside kept": 0.7833,
+    "outside caught": 0.9784,
+    "right answers": 0.7829,
+    "expected caught": 0.9912,
+    "caught: outside questions": 0.9935,
+    "caught: other topics": 0.9746
+   }
+  }
+ },
+ "small bots, each": [
+  {
+   "word similarity": 0.5659,
+   "sorter alone": 0.8394,
+   "sorter's lead": 0.8103,
+   "knowno": 0.8711
+  },
+  {
+   "word similarity": 0.5129,
+   "sorter alone": 0.8552,
+   "sorter's lead": 0.825,
+   "knowno": 0.859
+  },
+  {
+   "word similarity": 0.3875,
+   "sorter alone": 0.6697,
+   "sorter's lead": 0.6549,
+   "knowno": 0.7788
+  },
+  {
+   "word similarity": 0.4626,
+   "sorter alone": 0.836,
+   "sorter's lead": 0.7089,
+   "knowno": 0.8648
+  },
+  {
+   "word similarity": 0.5717,
+   "sorter alone": 0.7869,
+   "sorter's lead": 0.7616,
+   "knowno": 0.7899
+  },
+  {
+   "word similarity": 0.5386,
+   "sorter alone": 0.8234,
+   "sorter's lead": 0.596,
+   "knowno": 0.8693
+  },
+  {
+   "word similarity": 0.4865,
+   "sorter alone": 0.8727,
+   "sorter's lead": 0.74,
+   "knowno": 0.8956
+  },
+  {
+   "word similarity": 0.4956,
+   "sorter alone": 0.8667,
+   "sorter's lead": 0.8196,
+   "knowno": 0.8451
+  },
+  {
+   "word similarity": 0.4899,
+   "sorter alone": 0.895,
+   "sorter's lead": 0.8903,
+   "knowno": 0.9244
+  },
+  {
+   "word similarity": 0.6032,
+   "sorter alone": 0.9293,
+   "sorter's lead": 0.9156,
+   "knowno": 0.9461
+  }
+ ],
+ "big bot": {
+  "word similarity": {
+   "auroc": 0.8946,
+   "topic right": 0.8076,
+   "inside kept": 0.95,
+   "outside caught": 0.508,
+   "right answers": 0.7876,
+   "caught: outside questions": 0.508
+  },
+  "sorter alone": {
+   "auroc": 0.9503,
+   "topic right": 0.9222,
+   "inside kept": 0.95,
+   "outside caught": 0.773,
+   "right answers": 0.9007,
+   "caught: outside questions": 0.773
+  },
+  "sorter's lead": {
+   "auroc": 0.9212,
+   "topic right": 0.9222,
+   "inside kept": 0.95,
+   "outside caught": 0.505,
+   "right answers": 0.9022,
+   "caught: outside questions": 0.505
+  },
+  "knowno": {
+   "auroc": 0.9573,
+   "topic right": 0.9222,
+   "inside kept": 0.95,
+   "outside caught": 0.793,
+   "right answers": 0.8991,
+   "caught: outside questions": 0.793
+  },
+  "knowno, own cut": {
+   "0.99": {
+    "inside kept": 0.9871,
+    "outside caught": 0.522,
+    "right answers": 0.9178,
+    "expected caught": 0.2207,
+    "caught: outside questions": 0.522
+   },
+   "0.95": {
+    "inside kept": 0.9349,
+    "outside caught": 0.832,
+    "right answers": 0.892,
+    "expected caught": 0.5835,
+    "caught: outside questions": 0.832
+   },
+   "0.9": {
+    "inside kept": 0.8731,
+    "outside caught": 0.926,
+    "right answers": 0.8444,
+    "expected caught": 0.7541,
+    "caught: outside questions": 0.926
+   },
+   "0.8": {
+    "inside kept": 0.7607,
+    "outside caught": 0.959,
+    "right answers": 0.7449,
+    "expected caught": 0.884,
+    "caught: outside questions": 0.959
+   }
+  }
+ },
+ "big bot, lead": {
+  "word similarity": [
+   0.247,
+   0.328
+  ],
+  "sorter alone": [
+   -0.006,
+   0.048
+  ]
+ }
+}
